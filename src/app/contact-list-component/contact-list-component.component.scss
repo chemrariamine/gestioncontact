@@ -1,0 +1,50 @@
+.list-container {
+  width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fdfdfd;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.empty-list {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-item {
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  background-color: #f1f1f1;
+  display: flex;
+  justify-content: space-between;
+  transition: background-color 0.3s;
+}
+
+.contact-item:hover {
+  background-color: #e0e0e0;
+}
+
+.contact-name {
+  font-weight: bold;
+  color: #007bff;
+}
+
+.contact-email {
+  font-style: italic;
+  color: #555;
+}

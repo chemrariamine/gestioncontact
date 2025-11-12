@@ -1,0 +1,11 @@
+<p>list </p>
+<ul>
+  <li *ngFor="let contact of contacts" class="contact-item">
+    <span class="contact-name">{{ contact.nom }}</span> - 
+    <a class="contact-name" >{{ contact.id }}</a> -
+    <span class="contact-email">{{ contact.email }}</span>
+    <button type="button" (click)="supprimerContact(contact.id)">Supprimer</button>
+    
+  </li>
+  
+</ul>

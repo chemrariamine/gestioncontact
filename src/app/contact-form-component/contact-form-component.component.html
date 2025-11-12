@@ -1,0 +1,13 @@
+<h2>Ajouter un contact</h2>
+<form (ngSubmit)="ajouterContact()">
+    <div>
+        <label >Nom: </label>
+        <input type="text" [(ngModel)]="nouveauContact.nom" name="nom" required/>
+    </div>
+    <div>
+        <label> Email:</label>
+        <input type="email"[(ngModel)]="nouveauContact.email" name="email" required>
+    </div>
+    <button type="submit"> Ajouter</button>
+
+</form>
